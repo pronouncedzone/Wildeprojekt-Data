@@ -1,0 +1,46 @@
+{
+	"pack": {
+		"description": "Data pack for Wildeprojekt",
+		"pack_format": 15
+	},
+	"filter": {
+		"block": [
+			{
+				"namespace": "minecraft",
+				"path": "advancements/.*"
+			},
+			{
+				"namespace": "create",
+				"path": "advancements/.*"
+			},
+			{
+				"namespace": "immortalcoral",
+				"path": "advancements/.*"
+			},
+			{
+				"namespace": "minecraft",
+				"path": "recipes/.*"
+			},
+			{
+				"namespace": "conquest",
+				"path": "recipes/.*"
+			},
+			{
+				"namespace": "create",
+				"path": "recipes/.*"
+			},
+			{
+				"namespace": "hearthfire",
+				"path": "recipes/.*"
+			},
+			{
+				"namespace": "architects",
+				"path": "recipes/.*"
+			},
+			{
+				"namespace": "immortalcoral",
+				"path": "recipes/.*"
+			}
+		]
+	}
+}
